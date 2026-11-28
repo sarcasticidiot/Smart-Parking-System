@@ -109,7 +109,11 @@ Free slots: 8 / 10
 - Entry/exit time tracking instead of typing hours
 - Daily collection report
 
-## 👨‍💻 Author
-
+## 👨‍💻 Authors
+**Aksh Shaurya**
 **Kartik Bahuguna**
+**Sanidhya Shrivastava**
 GitHub: [@kartikbahuguna07](https://github.com/kartikbahuguna07)
+        [@sarcasticidiot](https://github.com/sarcasticidiot)
+        [@Maestrosenseiii](https://github.com/maestrosenseiii)
+
