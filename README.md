@@ -110,10 +110,7 @@ Free slots: 8 / 10
 - Daily collection report
 
 ## 👨‍💻 Authors
-**Aksh Shaurya**
-**Kartik Bahuguna**
-**Sanidhya Shrivastava**
-GitHub: [@kartikbahuguna07](https://github.com/kartikbahuguna07)
-        [@sarcasticidiot](https://github.com/sarcasticidiot)
-        [@Maestrosenseiii](https://github.com/maestrosenseiii)
+[Kartik Bahuguna](https://github.com/kartikbahuguna07)
+[Aksh Shaurya](https://github.com/sarcasticidiot)
+[Sanidhya Shrivastava](https://github.com/maestrosenseiii)
 
